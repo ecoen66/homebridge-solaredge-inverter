@@ -1,3 +1,8 @@
+# THIS CODE IS NO LONGER BEING DEVELOPED/SUPPORTED BY THE AUTHOR
+I have not used homebridge for a few years now, and no longer have a SolarEdge system.
+
+
+
 # homebridge-solaredge-inverter
 A [SolarEdge](https://www.solaredge.com) Inverter plugin for
 [Homebridge](https://github.com/nfarina/homebridge).  This creates a a set of Light Sensors in homekit,
